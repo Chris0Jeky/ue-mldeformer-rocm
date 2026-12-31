@@ -1,0 +1,11 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Lumen Deformer Train",
+	"Description": "Two editor calls Unreal does not expose: switch an ML Deformer asset's model, and press its Train button, from Python.",
+	"Category": "Animation",
+	"CanContainContent": false,
+	"Modules": [ { "Name": "LumenDeformerTrain", "Type": "Editor", "LoadingPhase": "Default" } ],
+	"Plugins": [ { "Name": "MLDeformerFramework", "Enabled": true } ]
+}
